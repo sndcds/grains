@@ -8,8 +8,8 @@ import (
 // IntArray is a reusable type for a JSON array of integers.
 // It supports both formats:
 //
-//	[{"category": 4}, {"category": 5}]  -> []int{4,5}
-//	[4,5]                                -> []int{4,5}
+//	[{"category": 4}, {"category": 5}] -> []int{4,5}
+//	[4,5] -> []int{4,5}
 type IntArray []int
 
 // UnmarshalJSON implements json.Unmarshaler
